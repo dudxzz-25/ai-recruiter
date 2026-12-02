@@ -7,6 +7,9 @@ from scoring import calculate_score, extract_skills
 class TestScoring(unittest.TestCase):
     def test_skill_extraction(self):
         self.assertEqual(extract_skills("Python e SQL"), {"python", "sql"})
+    def test_single_letter_and_punctuation(self):
+        self.assertGreater(calculate_score("C", "C")["score"], 0)
+        self.assertEqual(calculate_score("++", "##")["score"], 0)
     def test_good_match_scores_above_bad_match(self):
         job = "Python SQL pandas machine learning Git ETL"
         good = calculate_score("Python SQL pandas machine learning Git ETL", job)["score"]
