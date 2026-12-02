@@ -1,3 +1,37 @@
+# AI Recruiter — Explainable Resume Matching
+
+[![CI](https://github.com/dudxzz-25/ai-recruiter/actions/workflows/ci.yml/badge.svg)](https://github.com/dudxzz-25/ai-recruiter/actions/workflows/ci.yml)
+
+A web application that compares a resume with a job description using text similarity and skill extraction.
+
+**Business use case:** Assist users in identifying skills overlap and gaps in a transparent document comparison.
+
+## What is implemented
+
+Text or TXT/PDF input, TF-IDF, cosine similarity, matched/missing skills, combined score and SQLite analysis history.
+
+**Stack:** Python, Flask, scikit-learn, SQLite, pypdf, HTML, CSS, JavaScript.
+
+## Run locally
+
+From the repository root, with an activated Python virtual environment:
+
+```bash
+pip install -r requirements.txt
+python app/app.py
+python -m unittest discover -s tests -v
+```
+
+Open http://127.0.0.1:5000.
+
+**Scope and limitations:** Local demonstration only. Use fictional or anonymized resumes. Scores are not hiring decisions; the current UI is in Portuguese.
+
+[Leia a documentação em português](#português-brasil)
+
+---
+
+## Português (Brasil)
+
 # AI Recruiter
 
 <p align="center">
