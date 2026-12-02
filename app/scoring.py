@@ -23,7 +23,9 @@ def calculate_score(resume: str, job: str) -> dict:
     resume_n, job_n = normalize(resume), normalize(job)
     if not resume_n or not job_n:
         return {"score": 0, "semantic_score": 0, "skill_score": 0, "matched": [], "missing": []}
-    matrix = TfidfVectorizer(ngram_range=(1, 2), stop_words=None).fit_transform([resume_n, job_n])
+    if not re.search(r"\w", resume_n + job_n):
+        return {"score": 0, "semantic_score": 0, "skill_score": 0, "matched": [], "missing": []}
+    matrix = TfidfVectorizer(ngram_range=(1, 2), stop_words=None, token_pattern=r"(?u)\b\w+\b").fit_transform([resume_n, job_n])
     semantic = float(cosine_similarity(matrix[0:1], matrix[1:2])[0, 0])
     resume_skills, job_skills = extract_skills(resume_n), extract_skills(job_n)
     matched = sorted(resume_skills & job_skills)

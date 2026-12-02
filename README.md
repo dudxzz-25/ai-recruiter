@@ -105,3 +105,7 @@ O modelo não entende contexto semântico profundo, senioridade, qualidade da ex
 Desenvolvido por **Eduardo de Toledo Dias**.
 
 [Portfólio](https://dudxzz-25.github.io/portfolio-web/) · [GitHub](https://github.com/dudxzz-25) · [LinkedIn](https://www.linkedin.com/in/eduardo-de-toledo-dias-880b9834b/)
+
+## Segurança e privacidade
+
+Execução local com debug desativado. Upload limitado a 5 MiB por requisição, PDF a 20 páginas e textos a 50.000 caracteres. Somente TXT UTF-8 e PDF são aceitos. Use currículos fictícios ou anonimizados; o SQLite registra scores e competências, não o texto integral. O score é demonstrativo e não deve decidir contratações. Para implantação pública, adicione autenticação, TLS, rate limiting, isolamento de processamento e política de retenção.
